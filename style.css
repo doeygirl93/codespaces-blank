@@ -1,0 +1,27 @@
+img {
+    width: 670px;
+    margin-left: 450px;
+    margin-right: 450px;
+
+
+}
+
+
+body {
+    background-color: rgb(132, 0, 255);
+
+    color: rgb(225, 255, 0);
+
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+h1 {
+    color:blue;
+
+    font-size: 100px;
+
+    text-align: center;
+
+
+}
